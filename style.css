@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f3f6;
+}
+
+/* Navbar */
+.navbar {
+    background: #2874f0;
+    color: white;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar input {
+    width: 40%;
+    padding: 8px;
+    border: none;
+    border-radius: 2px;
+}
+
+.navbar button {
+    background: white;
+    color: #2874f0;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+/* Banner */
+.banner {
+    background: url('https://via.placeholder.com/1200x300') no-repeat center;
+    background-size: cover;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+/* Products */
+.products {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    width: 200px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.card img {
+    width: 100%;
+}
